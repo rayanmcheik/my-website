@@ -42,7 +42,7 @@ export default function ContactPage() {
 
     return (
         <main className="relative flex items-center justify-center min-h-screen px-4 pt-20 pb-20">
-
+<FloatNavbar></FloatNavbar>
             <div className="absolute inset-0 bg-[url('/backcontact.webp')] bg-cover bg-center z-0" />
             <div className="absolute inset-0 bg-black/10 z-0" />
 
